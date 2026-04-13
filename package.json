@@ -37,7 +37,7 @@
         "@salesforce/eslint-config-lwc": "^0.3.0",
         "@salesforce/lwc-jest": "^0.4.10",
         "eslint": "^5.15.1",
-        "lint-staged": "^8.1.5",
+        "lint-staged": "^16.4.0",
         "prettier": "github:prettier/prettier",
         "semver": "^5.6.0"
     },
